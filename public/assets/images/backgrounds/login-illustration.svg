@@ -1,0 +1,60 @@
+<svg width="500" height="400" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="500" height="400" fill="#E0F4F5"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="100" cy="100" r="60" fill="#03C9D7" opacity="0.1"/>
+  <circle cx="400" cy="300" r="80" fill="#FF9271" opacity="0.1"/>
+  
+  <!-- Plant -->
+  <ellipse cx="80" cy="350" rx="30" ry="15" fill="#2C5F2D"/>
+  <ellipse cx="75" cy="320" rx="20" ry="30" fill="#4A7C59"/>
+  <ellipse cx="90" cy="315" rx="18" ry="28" fill="#4A7C59"/>
+  
+  <!-- Desk -->
+  <rect x="150" y="280" width="250" height="15" rx="5" fill="#8B6F47"/>
+  <rect x="160" y="295" width="10" height="60" fill="#6B5537"/>
+  <rect x="380" y="295" width="10" height="60" fill="#6B5537"/>
+  
+  <!-- Laptop -->
+  <rect x="200" y="240" width="120" height="75" rx="3" fill="#2C3E50"/>
+  <rect x="205" y="245" width="110" height="60" fill="#E0F4F5"/>
+  <line x1="260" y1="315" x2="240" y2="280" stroke="#2C3E50" stroke-width="8"/>
+  <line x1="260" y1="315" x2="280" y2="280" stroke="#2C3E50" stroke-width="8"/>
+  
+  <!-- Coffee cup -->
+  <ellipse cx="350" cy="270" rx="15" ry="8" fill="#8B4513"/>
+  <rect x="335" y="250" width="30" height="25" rx="3" fill="#FFFFFF" stroke="#8B4513" stroke-width="2"/>
+  <path d="M 365 260 Q 375 260 375 265" stroke="#8B4513" stroke-width="2" fill="none"/>
+  
+  <!-- Person sitting -->
+  <circle cx="260" cy="200" r="25" fill="#FFD1A1"/>
+  <ellipse cx="260" cy="240" rx="40" ry="50" fill="#FF9271"/>
+  <rect x="235" y="280" width="15" height="40" rx="5" fill="#4A90E2"/>
+  <rect x="270" y="280" width="15" height="40" rx="5" fill="#4A90E2"/>
+  
+  <!-- Arms -->
+  <path d="M 240 230 Q 200 240 195 250" stroke="#FFD1A1" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 280 230 Q 300 240 305 250" stroke="#FFD1A1" stroke-width="12" stroke-linecap="round"/>
+  
+  <!-- Medical symbols floating -->
+  <g opacity="0.6">
+    <circle cx="420" cy="80" r="15" fill="#FF9271"/>
+    <rect x="418" y="72" width="4" height="16" fill="white"/>
+    <rect x="412" y="78" width="16" height="4" fill="white"/>
+  </g>
+  
+  <g opacity="0.6">
+    <path d="M 80 150 L 90 130 L 100 150 L 120 155 L 105 170 L 110 190 L 90 180 L 70 190 L 75 170 L 60 155 Z" fill="#03C9D7"/>
+  </g>
+  
+  <g opacity="0.6">
+    <circle cx="380" cy="180" r="12" fill="#4A7C59"/>
+    <path d="M 380 170 Q 380 180 375 185 T 380 195" stroke="white" stroke-width="3" fill="none"/>
+  </g>
+  
+  <!-- Text elements -->
+  <text x="250" y="380" text-anchor="middle" fill="#03C9D7" font-family="Arial, sans-serif" font-size="16" font-weight="bold">
+    Healthcare Management
+  </text>
+</svg>
